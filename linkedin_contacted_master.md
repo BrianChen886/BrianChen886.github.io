@@ -1,0 +1,79 @@
+# 已找過的 LinkedIn 名單（排程用，避免重複）
+
+## 2026-11-12（branch claude/focused-allen-vztr4j）
+- Jui-Te Huang — https://www.linkedin.com/in/huangjuite/
+- Chia Hao Lin — https://www.linkedin.com/in/jotarun/
+- Tsung-Yen (Jimmy) Yang — https://www.linkedin.com/in/tsung-yen-yang/
+- Shin-I Cheng — https://www.linkedin.com/in/shin-i-cheng-8543651a3/
+- Hsiang-Chieh Tsou — https://www.linkedin.com/in/hctsou/
+- Chiao-Wei Hsu — https://www.linkedin.com/in/chiao-wei-hsu/
+- Yi Yang — https://www.linkedin.com/in/yyang01/
+- Yeh Yu-Hsuan — https://www.linkedin.com/in/yeh-yu-hsuan-7b6ba0205/
+- Yi-Ting Lin — https://www.linkedin.com/in/yi-ting-lin/
+- Chih-Yu (Phil) Wang — https://www.linkedin.com/in/cywang-phil/
+- Ethan Tzang — https://www.linkedin.com/in/ethantzang/
+- Yi-Ta Chuang — https://www.linkedin.com/in/yi-ta-chuang-9497b937/
+- Chiao-Chang Chang — https://www.linkedin.com/in/chiao-chang-chang/
+- Ethan (Po-Han) Chen — https://www.linkedin.com/in/pohannc/
+- Tzu-Hao Huang — https://www.linkedin.com/in/tzuhao0620/
+- Chih-Kang Chang — https://www.linkedin.com/in/chih-kang/
+- Hou-Yi Lin — https://www.linkedin.com/in/hou-yi-lin/
+- Shagun Uppal — https://www.linkedin.com/in/shagunuppal/
+- Abhishek Iyer — https://www.linkedin.com/in/abhishek-iyer-robotics/
+- Bhuvan Jhamb — https://www.linkedin.com/in/bhuvanjhamb/
+- Anirudh Vemula — https://www.linkedin.com/in/vvanirudh/
+- Chien-Hui (Christina) Liao — https://www.linkedin.com/in/chienhuiliao/
+- Kun Ying Liu — https://www.linkedin.com/in/kunyingliu/
+- Eric Weng — https://www.linkedin.com/in/eric-weng-34a42279/
+- Yung-Chieh Lo — https://www.linkedin.com/in/yung-chieh-lo-03250113/
+- Yu-Ting (Tim) Lee — https://www.linkedin.com/in/yutingtimlee/
+- Shin-Kai Chen — https://www.linkedin.com/in/shin-kai-chen-7798716b/
+- Be-Wen Ko — https://www.linkedin.com/in/bewen-ko-sw-engineer/
+- Hsin-Hsiao Lin — https://www.linkedin.com/in/hsinhsiao/
+- Jen Hao (Mars) Yang — https://www.linkedin.com/in/jen-hao-mars-yang-20614b66/
+- Tsung-Han (Robin) Hsieh（備選，無網址）
+- Chien-Ming Huang（備選，無網址）
+- Jia-Bin Huang（備選，無網址）
+- Yi-Hsuan Tsai（備選，無網址）
+- Chen-Lung (Eric) Lu（備選，無網址）
+- Yu-Ming (Eric) Chen（備選，無網址）
+- Peter Kuan-Ting Yu（備選，無網址）
+
+## 2026-12-15
+- Cheng-Hung Hsieh — https://www.linkedin.com/in/cheng-hung-hsieh-507962262/
+- YuChien Yu — https://www.linkedin.com/in/yuchien-yu-5041aa254/
+- Pou-Chun Kung — https://www.linkedin.com/in/pou-chun-kung/
+- Sam Yu-Shiuan Chu — https://www.linkedin.com/in/sam-yushiuan-chu/
+- Yi-Chyun Chiou — https://www.linkedin.com/in/yi-chyun-chiou-7b7a6282/
+- Chieh Hsu — https://www.linkedin.com/in/chieh-hsu-733744163/
+- James Lin — https://www.linkedin.com/in/chincheng-lin
+- Max Lai — https://www.linkedin.com/in/max-lai-11565a6/
+- Trong-Doan Nguyen — https://www.linkedin.com/in/doannt/
+- Shao-Yuan Lo — https://tw.linkedin.com/in/shaoyuanlo
+- Oscar Li — https://tw.linkedin.com/in/oscar-swli
+- Pras Velagapudi — https://www.linkedin.com/in/pvelagapudi/
+- Josh Caputo — https://www.linkedin.com/in/joshcaputo
+- Damion Shelton — https://www.linkedin.com/in/damion-shelton
+- Zach Nobles — https://www.linkedin.com/in/zach-nobles/
+- Wuming Zhang — https://www.linkedin.com/in/wuming-zhang-cmu
+- Keaton Scherpereel — https://www.linkedin.com/in/keaton-scherpereel-4a0a18144/
+- Kathryn Zealand — https://www.linkedin.com/in/kathryn-zealand
+- Rachel Harris — https://www.linkedin.com/in/rachel-harris-90443383/
+- Michelle Ryan — https://www.linkedin.com/in/m-ryan-eng/
+- Tim Swift — https://www.linkedin.com/in/timaswift/
+- Kristopher Li — https://www.linkedin.com/in/kristopherli/
+- Peter Loan — https://www.linkedin.com/in/peter-loan-9738528/
+- Tim Jokerst — https://www.linkedin.com/in/tim-jokerst-11722b184/
+- Peiqi Liu — https://www.linkedin.com/in/peiqi-liu-2a40901b6/
+- Aaron Edsinger — https://www.linkedin.com/in/aaron-edsinger-51b5a54/
+- Jim Fan — https://www.linkedin.com/in/drjimfan/
+- Yan-Ying Chen — https://www.linkedin.com/in/yan-ying-chen/ 或 https://www.linkedin.com/in/yan-ying-chen-03a1b66a/
+- Ramsay C. — https://www.linkedin.com/in/ramsaychu/
+- Jen-Po Cheng — https://linkedin.com/in/jenpocheng
+- Ming-Yu Liu（備選，無網址）
+- Harjatin Baweja（備選，無網址）
+- Joe Norby（備選，無網址）
+- Vaidehi Wagh（備選，無網址）
+- Ting-Kuei Hu（備選，無網址）
+- Yi-Chiao Wu（備選，無網址）
+- Ni-Ching Lin、Tzu-Kuan Chuang（備選，無網址）
