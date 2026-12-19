@@ -24,7 +24,7 @@
 **3. Bruce Li**：https://www.linkedin.com/in/bruce-li-future/
 - 依據：NCTU 物理學士（2008–2012）；Apple Machine Learning Engineer。城市和團隊未顯示。
 - 可信度：中。
-> Hi Bruce, I'm Brian, an NYCU alum now in CMU's Robotics MS. I also changed fields, from biomedical engineering to robot learning, so your move from NCTU physics to ML at Apple stood out. Let's connect!
+> Hi Bruce, I'm Brian, an NYCU alum now in CMU's Robotics MS. I also changed fields, from biomedical engineering to robotics, so your move from NCTU physics to ML at Apple stood out. Let's connect!
 
 **4. Freeman (Hsien-Yen) Chiu**：https://www.linkedin.com/in/freeman-hsien-yen-chiu-b57ab212/
 - 依據：NCTU（學位未顯示）；NVIDIA，San Jose；標題寫 algorithm development、large scale solver/optimization、machine learning。資深。
