@@ -1,0 +1,528 @@
+# 已找過的 LinkedIn 名單（所有排程執行彙整，避免重複；2026-12-25 更新）
+
+注意：12/23、12/24 與更早幾次的名單只存在 claude.ai artifact，沒有推到分支；下次執行請同時比對 artifact。
+
+## 2026-12-25 新增
+- Justin Yang
+- Michael I-Chih Wang
+- Ting-Wei Wang
+- Sida Wang
+- Pulkit Goyal
+- Jaineel Dalal
+- Andrew Osborn
+- Victoria Feng
+- Adam Zeloof
+- Hannah He
+- Rafael Pelles (rpelles)
+- Brian Acosta
+- Mustafa Hasekioglu
+- Maya Guru
+- Alp Aydinoglu
+- Ahmad Amine
+- Levon Avagyan
+- Swati Gupta
+- Rishabh Jangir
+- Bingjie Tang
+- Twan Koolen
+- Greg Izatt
+- Brendan Quinlivan
+- Mike Rouleau
+- Julia Butterfield
+- Ian Cullen
+- Jairo Maldonado
+- Cara Welker
+- Hannah Frame
+- Kevin Bui
+- 備選姓名：Nathalie Degenhardt, Rohan Rao, Katy Muhlrad, Mark Petersen, Zack Jackowski, Benjamin Katz, Max Shepherd, Kim Ingraham, Nick Yan, Pin-Wei (Champ) Chen, Adam Zeloof, Abhiram Ghanta, Patrick Murphy, Leo Medrano, Vincent Chiu
+
+## 2026-12-24 新增（來自 artifact）
+- Ting-Wu (Rudy) Chin
+- Li-Pu Chen
+- Yun Chin Lin
+- Shu-Kai Lin
+- Sean Chung
+- Chun-Hsien Lin
+- Yufei Wang
+- Zhanyi Sun
+- Charlie Kemp
+- Aaron Edsinger
+- Tapomayukh (Tapo) Bhattacharjee
+- Amal Nanavati
+- Steve Collins
+- Patrick Slade
+- Aaron Young
+- Elliott Rouse
+- Tommaso Lenzi
+- Zach Lerner
+- Luke Mooney
+- Kathryn Zealand
+- He (Helen) Huang
+- Shuo-Hsiu (James) Chang
+- Pei-Chun Kao
+- Hao-Yuan Hsiao
+- Yu-Chi Lin
+- Yen-Jen Wang
+- Yen-Ling Kuo
+- Cheng-Chun Hsu
+- Scott Uhlrich
+- Nidhi Seethapathi
+- 備選姓名：Chen-Yu Lee, Oscar Li, Jeremy Chu, I-Chieh Lee, Conor Walsh, Łukasz Kidziński
+
+## 2026-12-23 新增（來自 artifact）
+- Chung-Ying (Owen) Tsai
+- Tzurei Chen
+- Hsiang-Ling (Sharon) Teng
+- Szu-Ping Lee
+- Wentai Liu
+- Ya-Hsin (Sarah) Chang
+- Yun-An (Ann) Lin
+- Yao-Chih Lee
+- Chieh-Yun Chen
+- Hung-Yueh Chiang
+- Tzu-Hsien (Ben) Lee
+- Tzu-Hsuan Chou
+- Kun-Ying Liu
+- Yi-Tsen (Amy) Pan
+- Hao-Tien (Lewis) Chiang
+- De-An Huang
+- Yen-Chen Lin
+- Tzu-Yuan (Justin) Lin
+- Ching-An Cheng
+- Russell Wong
+- Andy (Chieh-En) Tsai
+- Ankur Deka
+- Shun Iwase
+- Rawal Khirodkar
+- Sam Schoedel
+- Rachel Jackson
+- Tianyao Chen
+- Gwendolyn (Gwen) Bryan
+- Christoph Nuesslein
+- Reese Peterson
+
+## 2026-12-22 新增
+- Joe Chang (joe--chang)
+- Tsen-Yen Hsiao (tsen-yen-hsiao-183001271)
+- Wen-Hao (Victor) Chiang (wen-hao-victor-chiang)
+- Hsin-Chang Tsai (hsin-chang-tsai-a7060921)
+- Aaron Hsiu-Ming Tsai (aaron-hsiu-ming-tsai-71372236)
+- Jui Yi Wu (daronwu)
+- Yen-Ying Kung (yen-ying-kung)
+- Stephen Huang (stephen-huang-04985310)
+- Roger Lin (roger-lin-902477196)
+- Wen-Han Hsieh (wen-han-hsieh-269836279)
+- ChaoI Tuan (chaoituan)
+- Si Heng Teng (siheng-teng)
+- Yikuan Fang (yikuanfang)
+- Nicholas Chung (nicholas-chung-cmu)
+- Dvij Kalaria (dvij-kalaria-707a5a175)
+- Cherie Ho (cherieho)
+- Yu Chien Hou (yuchienhou)
+- Simin Liu (simin-liu-814ba6122)
+- Quentin Daurat (quentin-daurat-136a06228)
+- Tess Meier, PhD (tess-meier-phd-635119137)
+- Zohre Karimi (zohre-karimi-a79336172)
+- Shivani Guptasarma (shivani-guptasarma)
+- Mostafa Hussein, PhD (mostafa-hussein-phd)
+- Gavin Chen (gavinchen9616)
+- Hai-Ning Wu (hainingwu)
+- Jonah Siekmann (jonah-siekmann)
+- Qingkai Lu (qingkai-lu-1550b13a)
+- Seung Hyeon (Sean) Bang (shbang91)
+- Siddharth Saha (sahasiddharth611)
+- Robert Kanko (robert-kanko)
+- 備選 slug：paymansharafian, chihhungking, russell-mendonca, jonlussier, anishmampetta, jasonjzliu, sriramsk, zhixuan-liu, judith-brown
+- 備選姓名：Payman Sharafian, Chih-Hung King, Russell Mendonca, Jonathan Lussier, Anish Mampetta, Jason Liu, Sriram Krishna, Zhixuan Liu, Judith Brown
+
+
+## 2026-12-21 新增
+- Sidney Nimako-Boateng (snibo)
+- Pablo Ortega Kral (paok)
+- Kelly Zhu (kellyzhu-ca)
+- Shaival Parikh (shaival-parikh)
+- Chun-Hsien Lin (chun-hsien-lin-13a1089b)
+- Chien-Yao Wang (chien-yaowang)
+- Chun-Kai Yang (yang-chun-kai)
+- Kyle Stachowicz (kylestach)
+- Tesca Fitzgerald (tesca)
+- Ray Browning (ray-browning)
+- Kajal Gada (kajalgada)
+- Adam Allevato (adamallevato)
+- James Arnold (jma98)
+- Levi Allery (leviallery)
+- Jimson G. Ngeo (jngeo)
+- 未查證線索 slug：ar-n, nichite, nimstr, bkott, bvundurthy, adi32, ts3, jerrickliu, hosikchae, htmin, clyao, mylin651, gwynsc, cchao18
+- 未查證線索姓名：Nicolas Hite, Nima Rahnemoon, Benjamin Kott, Bhaskar Vundurthy, Aditya Rauniyar, Tianyue Ruby Sun, Hosik Chae, Han-Tsung Min, Chung-Ling Yao, Ming-Yu Lin, Chia-Chun Chao, Yun-Hsuan (Melody) Su
+
+
+## 2026-12-20 新增
+- Shih-Cheng (Rylan) Peng (rylanpeng)
+- Yi-Chien Chang (yichien-chang)
+- Siffi Singh (siffi)
+- Yu-Han Hung（洪瑜涵） (yuhanhung0904)
+- Sheng-Jung Yu (shengjungyu)
+- Yu Jen Wang (yujenwang-phd)
+- ChihWei Yeh (chihweiyeh)
+- Wei-Cheng Kuo (wei-cheng-kuo)
+- Yu Ping Chen (yu-ping-chen-69317269)
+- Jeremy Pan (jeremy-pan-b5b50a13)
+- Sid Yang (sidyang)
+- Yolin Chen (yolin-chen-2773b372)
+- Sam Hsu (sam-hsu-b6b24a6)
+- Inseung Kang (inseung-kang-1632a4b1)
+- Mohamed Fazil (mohamedfazilrobotics)
+- Ariel Kapusta (ari-kapusta)
+- Alexander Broad (alexander-broad-67345a20)
+- Amal Nanavati (amalnanavati)
+- Rajat Kumar Jenamani (rkjenamani)
+- Liyiming Ke (kelym)
+- Nikhil Sobanbabu (nikhilsobanbabu)
+- AJ Bull (augustjbull)
+- Dabin Choe (dabinkchoe)
+- Richard Nuckols (richardwnuckols)
+- Grace Hunt (grace-hunt-834024112)
+- Kevin Bergamin (kevin-bergamin-47813b1a1)
+- Chintan Desai (chintan94)
+- Tzu Chin Ho (tzu-chin-ho-759837319)
+- Deepak Gopinath (1985deepakgopinath)
+- Minh Tran (mqtran2)
+- 備選 slug：yi-cheng-fang-0a709b2b1, weiling-chen-48403bb5, yichun-ally-chen-bb23b91a, peter-wang-596abb77, wanchun-yang-222a26120, paul-chiang-80366125, yu-che-wang, shu-ming-chang, po-sen-tseng-b65367204, yi-pu-tsai-646525a2, jenchung-chao, chihchechung, jameschuang1, chihyung-liang, kaminyou, shehabattia, julian-mehu-6aa76725, krithika-swaminathan1
+- 備選姓名：Yi-Cheng Fang, Weiling Chen, YiChun (Ally) Chen, Peter Wang, Wanchun Yang, Paul Chiang, Yu-Che Wang, Shuming Chang, Po-Sen Tseng, Yi-Pu Tsai, Jen-Chung Chao, Chih-Che (Oliver) Chung, James Chuang, Chih-Yung Liang, Ming-Yang Ho, Shehab Attia, Julian Mehu, Krithika Swaminathan, Yun-Hsuan (Melody) Su
+
+
+## 2026-12-19 新增
+- Ching-Ting Lin (ching-ting-lin-257b8215a)
+- Yichi Chen (yichi-chen-b49156100)
+- Bruce Li (bruce-li-future)
+- Freeman (Hsien-Yen) Chiu (freeman-hsien-yen-chiu-b57ab212)
+- Yu-Chen (Eric) Sun (yu-chen-eric-sun-63924036)
+- Kuan-Yi Li (kuan-yi-li-1a7682b4)
+- Chih-Yuan (Benjamin) Chen (benjcyc)
+- Chao-Hui Huang (chao-hui-huang)
+- Yu-Ju Huang (yu-ju-huang)
+- Robin Huang (robin427)
+- Chengho Yu (chengho-yu-131ba31b)
+- Peter Lin (peter-lin-331ba176)
+- Ting-Kuo Lo (ting-kuo-lo-587416b)
+- Chia-Ta Tsai (chia-ta-tsai-45792a91)
+- Vinitha Ranganeni (vinitha-ranganeni-b0907712b)
+- Reuben Aronson (reuben-aronson-1780541b)
+- Carl Curran (carl-curran-a5a55745)
+- Emek Barış Küçüktabak (emek-bar%C4%B1%C5%9F-k%C3%BC%C3%A7%C3%BCktabak)
+- Ryan Alcantara (ryan-alcantara)
+- Jesse Marshall (jessedmarshall)
+- Jaehyun Bae (jaehyun-bae)
+- Caleb Thomson (caleb-thomson)
+- Michael Raitor (michael-raitor-69bba166)
+- Luis Cubillos (lhcubillos)
+- Yuanhang Zhang (yuanhang-zhang-7969372a2)
+- Victor Hwang (victor-hwang-a50ba288)
+- Helen Jiang (helenjiang17)
+- Yen-Jen Wang (wangyenjen)
+- Hung-Jui (Joe) Huang (hung-jui-huang-495110a8)
+- I-Chun Arthur Liu (i-chun-arthur-liu)
+- 備選 slug：ping-chuan-chiang-7b77bb8b, ryan-wang-a217b973, vince-lin-3b348413, pinyen-chen, chih-chin-chi, ohinic, julius-chi-lin-yeh-51868b160, holunwu, hankhplee, phillipgrice, tiffanychen2, hee-doo-yang-2a3173104, logan-van-engelhoven, james-dunne-813a96b1, niveditha-muthukrishnan-714953b9, mlamsey, sasha-salter-0808b2a4, cxhernandez, karan-dhabalia, kenny-shaw, murtaza-dalal, jackyliang42, zifu-wan-5b7714272, hsiao-yu-fish-tung-828b6a31, li-heng-lin, chia-hsien-gary-lin-62b74422, pin-wen-wang, po-chen-wu
+- 備選姓名：Ping-Chuan Chiang, Ryan Wang, Vince Lin, Pin-Yen Chen, Chih-Chin Chi, Chih-Hai Su, Julius Chi-Lin Yeh, Ho-Lun (Allen) Wu, Hao-Ping (Hank) Lee, Phillip Grice, Tiffany Chen, Hee Doo Yang, Logan Van Engelhoven, James Dunne, Niveditha Muthukrishnan, Matthew Lamsey, Sasha Salter, Carlos Xavier Hernández, Karan Dhabalia, Kenny Shaw, Murtaza Dalal, Jacky Liang, Zifu Wan, Hsiao-Yu Fish Tung, Li-Heng Lin, Chia-Hsien (Gary) Lin, Pin-Wen Wang, Po-Chen Wu
+
+## 2026-12-18 新增
+- Fu-Chun Yeh
+- Szu-Ping Lee
+- Pai-Yen Chen
+- Wentai Liu
+- Ying-Chen (Daphne) Chen
+- Jenshan Lin
+- Wei-Chuan Shih
+- Chih-Hui (John) Ho
+- Jia-Yu (Tim) Pan
+- Yun-Wei Chu
+- Shih-Po (Robert) Lee
+- Chieh-Yun Chen
+- Yun-An (Ann) Lin
+- Kuanyen Liu
+- Binit Shah
+- Blaine Matulevich
+- Vy Nguyen
+- Henry M. Clever
+- Benjamin A. Newman
+- Karl Pertsch
+- Patrick Kaifosh
+- Zhengyi (Zen) Luo
+- Stuart Diller
+- Rawal Khirodkar
+- Ye Yuan
+- Patrick Franks
+- Gwendolyn (Gwen) Bryan
+- Dean D. Molinaro
+- Matthew (Matt) Yandell
+- Jean-François (JF) Duval
+- 備選：Zachary Lerner, Blair Lock, Jon Dekar, Steffi Paepcke, Ruta Desai, Dexter Ang, Jiunn-Yeu Chen (jiunn-yeu-chen-386ba539), Che-Yen (Leo) Lu, Tzu-Hsuan Chou, Fang-Yu Syu, Yen-Sheng Lin, Cheng-Chun Hsu, Chun-Chih (Jerry) Teng
+
+## 2026-12-17 新增
+- Joshua (Cheng-Shiu) Chung
+- Hsiang-Wei Huang
+- Gene Lin
+- Li-Pu Chen
+- Hao-Lin (Mike) Chiu
+- Ping-Yen Chou
+- Wen-Hao Liu
+- Chao-Hsiung Hung
+- Meng-Huan Ho
+- Aaron Huang
+- Eric Dittus（杜優奇）
+- Scott Uhlrich
+- Rahul Rajan
+- Sam Menaker
+- Ryan Mott
+- Samuel Reimer
+- Brian Chemel
+- Youngmok Yun
+- Kate (Katherine) Tsui
+- Andrea Thomaz
+- Nikolai Romanov
+- Wenda Wang
+- Alfred (Al) Rizzi
+- Benjamin (Ben) Stephens
+- Eric Whitman
+- Scott Kuindersma
+- Alex Alspach
+- Max Bajracharya
+- Jerry Pratt
+- Nick Paine
+- 備選：Chien-Si Chiu (uihcsc), Chia-Yang Tsai, Chih-Hong Wang, Gabriel Forsythe y Korzeniewicz, Tsung-Yu Lin, Cheng-Hsin (Emily) Wuu, Chia-Yin Tsai, Jui-Che Chiang, Russ Angold
+
+## 之前所有執行（姓名與 LinkedIn slug）
+- # slugs
+- Aadeel Akhtar
+- Aaron Edsinger
+- Abulikemu Abuduweili
+- Akhil Padmanabha
+- Alex Tu
+- Anna Roumiantseva
+- Antoine Falisse
+- Carlos Asmat
+- Cavin Song
+- Charlie Kemp
+- Chen-Hsuan Lin
+- Chen-Lung (Eric) Lu
+- Cher-Hung Chang 
+- Chia Hao Lin 
+- Chia-Hung Tsai
+- Chia-Tung (Mark) Ho
+- Chiao-Chang Chang
+- Chiao-Chang Chang 
+- Chiao-Wei Hsu
+- Chiao-Wei Hsu 
+- Chien Erh (Cynthia) Lin
+- Chien-Hui (Christina) Liao 
+- Chien-Hui Christina Liao 
+- Chien-Ming Huang
+- Chih-Yao (Kevin) Ma
+- Chris Paxton
+- Christina Liao
+- Chun-Chi Chen
+- Chun-Hao Liu
+- Chun-Yu (Jerry) Hou
+- David Jea
+- De Ru (Darryl) Tsai
+- Fastest fix
+- Frank Chang
+- Frank Chang 
+- Ginés Hidalgo
+- Harjatin Baweja
+- Hsiang-Ling (Sharon) Teng
+- Hsiang-Yu Lin
+- Hsin-Hsiao Lin
+- Hsin-Hsiao Lin 
+- Hsu-kuang Chiu
+- Hsuan-Ya Yu
+- Hungchih Lai
+- Ignacio Galiana
+- Isaac Wang
+- Jay Wei
+- Jesse Hong
+- Jia-Bin Huang
+- Jo-Han Yu
+- Joe Norby
+- Jonathan Hurst
+- Jorgen Pedersen
+- Josh Caputo
+- Kai-Chun Liu
+- Kathryn Zealand
+- Kirby Ann Witte
+- Kuan-Hui Lee
+- Kuang-Huei Lee
+- Laura Herlant
+- Leo Chen 
+- Liang-Chieh (Jay) Chen
+- Liang-Chien Liu
+- LinkedIn
+- Linus Park
+- Luke Mooney
+- Matthew Wu
+- Maxwill Lin
+- Meng-Jiun Chiou（邱盟竣）
+- Mike Dooley
+- Ming-Yu Liu
+- Nai-Chieh Huang
+- Naveen Kuppuswamy
+- Next step
+- Nitish Thatte
+- Peter Kuan-Ting Yu
+- Pin-Yu Chen
+- Po-Jui (Ray) Huang
+- Pou-Chun (Frank) Kung
+- Pras Velagapudi
+- Prof. Jing-Sheng Li
+- Prof. Tzyy-Ping Jung
+- Prof. Yih-Kuen Jan
+- Sam Yu-Shiuan Chu
+- Samuel Wang
+- Sean Yen
+- Shih-En Wei
+- Shih-Yun Lo
+- Shin-Kai Chen 
+- Shu-Kai Lin
+- Shuo Yang
+- Siyuan Feng
+- Steven Cadavid
+- Steven Huang
+- Tim Swift
+- Ting-Kuei Hu
+- Ting-Sheng (Tim) Chu
+- Ting-Wu (Rudy) Chin
+- Tomas Simon
+- Tony Liu
+- Tsung-Han (Robin) Hsieh
+- Tsung-Han (Robin) Hsieh; Chien-Ming Huang; Jia-Bin Huang; Yi-Hsuan Tsai; Chen-Lung (Eric) Lu; Yu-Ming (Eric) Chen; Peter Kuan-Ting Yu; Harjatin Baweja; Vaidehi Wagh; Ting-Kuei Hu; Ni-Ching Lin; Tzu-Kuan Chuang; Antoine Falisse; William Wei-Ting Kuo; Maxwill Lin; Min-Hung Chen; Hao-Tien Lewis Chiang; Terry Yang; Kuan-Hui Lee
+- Tzu-Hsien Lee
+- Vaidehi Wagh
+- Victor Lin
+- Vivian Chu
+- Wayne Tung
+- Wei-Lin Chen
+- Wenli Xiao
+- William Wei-Ting Kuo
+- Yan-Ying Chen
+- Yao-Chih Lee
+- Yao-Chuan Chang
+- Yen-Cheng Liu
+- Yi Yang
+- Yi Yang 
+- Yi-Chiao Wu
+- Yi-Chyun Chiou
+- Yi-Hsuan Tsai
+- Yi-Pai Huang
+- Yifei Li
+- Yilun Chen
+- Ynjiun Paul Wang 
+- Young Hsieh 
+- Yu Huang
+- Yu-Chuan (Andersen) Huang
+- Yu-Hsuan Li
+- Yu-Ming (Eric) Chen
+- Yu-Wei Chao
+- Yun-Ta Tsai
+- aaron-edsinger-51b5a54
+- abhishek-iyer-robotics
+- abulikemu-abuduweili-9305b0171
+- aky-chen-92532273
+- annaroumiantseva
+- bewen-ko-sw-engineer
+- bhuvanjhamb
+- casmat
+- cavin-song-44140b42
+- charlie-kemp-96b0a9159
+- cheng-hung-hsieh-507962262
+- cher-hung-chang
+- chia-hung-tsai-32b0006a
+- chiao-chang-chang
+- chiao-wei-hsu
+- chieh-hsu-733744163
+- chienhuiliao
+- chih-kang
+- chincheng-lin
+- chun-chi-chen-09393610a
+- chun-yu-hou
+- cywang-phil
+- damion-shelton
+- doannt
+- drjimfan
+- eric-weng-34a42279
+- ethantzang
+- frank-chang-a8818421
+- gineshidalgo
+- hctsou
+- hou-yi-lin
+- hsiang-ling-sharon-teng-82924695
+- hsiang-yu-lin-94b6099b
+- hsinhsiao
+- huangjuite
+- isaac-wang-711ab17a
+- jen-hao-mars-yang-20614b66
+- jenpocheng
+- jessehongca
+- jo-han-yu-587959115
+- josephnorby
+- joshcaputo
+- jotarun
+- kai-chun-liu-3aa659107
+- kathryn-zealand
+- keaton-scherpereel-4a0a18144
+- kristopherli
+- kuanghuei
+- kunyingliu
+- leo-chen-7951b458
+- lukemmooney
+- m-ryan-eng
+- matthew-wu-56793171
+- max-lai-11565a6
+- mingyuliu
+- naisyuanchang
+- oscar-swli
+- peiqi-liu-2a40901b6
+- peter-loan-9738528
+- pohannc
+- pou-chun-kung
+- pvelagapudi
+- rachel-harris-90443383
+- ramsaychu
+- sam-yushiuan-chu
+- seanyentw
+- shagunuppal
+- shaoyuanlo
+- shih-en-wei-a9254586
+- shih-yun-lo-0ab093b5
+- shin-i-cheng-8543651a3
+- shin-kai-chen-7798716b
+- simon-heimowitz
+- steven-huang-54388441
+- tim-jokerst-11722b184
+- timaswift
+- ting-sheng-chu
+- tomas-simon-84a888123
+- tsung-yen-yang
+- tzuhao0620
+- vivianchu
+- vlin59
+- vvanirudh
+- wenli-xiao
+- wuming-zhang-cmu
+- xin-yue-7681a64a
+- yan-ying-chen
+- yan-ying-chen-03a1b66a
+- yaochuanchang
+- yeh-yu-hsuan-7b6ba0205
+- yi-chyun-chiou-7b7a6282
+- yi-pai-huang-79956540
+- yi-ta-chuang-9497b937
+- yi-ting-lin
+- ynjiun-paul-wang-ab368118
+- young-hsieh-37663713
+- yu-chuan-huang
+- yu-huang-b08b72107
+- yuchien-yu-5041aa254
+- yung-chieh-lo-03250113
+- yutingtimlee
+- yyang01
+- zach-nobles
+- zixu-zhang-038b8089
